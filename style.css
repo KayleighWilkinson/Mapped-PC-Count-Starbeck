@@ -1,0 +1,178 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: #f4f4f4;
+  color: #222;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header */
+
+.app-header {
+  padding: 1rem 1.5rem;
+  background: #ffffff;
+  border-bottom: 1px solid #ddd;
+}
+
+.app-header h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.4rem;
+}
+
+.app-header .subtitle {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Layout */
+
+.app-main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(260px, 1fr);
+  gap: 0;
+  min-height: 0;
+}
+
+.map-panel {
+  position: relative;
+  min-height: 0;
+}
+
+#map {
+  height: 100%;
+  width: 100%;
+}
+
+/* Legend */
+
+.map-legend {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.75rem 1rem;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  font-size: 0.8rem;
+  max-width: 240px;
+}
+
+.map-legend h2 {
+  margin: 0 0 0.4rem;
+  font-size: 0.9rem;
+}
+
+.map-legend ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0.4rem;
+}
+
+.map-legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.25rem;
+}
+
+.legend-swatch {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+}
+
+/* Colour bands */
+
+.swatch-low {
+  background: #ffb347; /* low count */
+}
+
+.swatch-mid {
+  background: #ff7043; /* medium count */
+}
+
+.swatch-high {
+  background: #e53935; /* high count */
+}
+
+.legend-note {
+  margin: 0;
+  color: #666;
+}
+
+/* Summary panel */
+
+.summary-panel {
+  padding: 1rem 1.25rem;
+  background: #fafafa;
+  border-left: 1px solid #ddd;
+  overflow-y: auto;
+}
+
+.summary-panel h2 {
+  margin-top: 0;
+  font-size: 1.05rem;
+}
+
+#summary-list {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  font-size: 0.9rem;
+}
+
+#summary-list li {
+  padding: 0.4rem 0;
+  border-bottom: 1px dashed #ddd;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.summary-label {
+  font-weight: 500;
+}
+
+.summary-value {
+  color: #333;
+}
+
+/* Popups */
+
+.leaflet-popup-content-wrapper {
+  border-radius: 0.75rem;
+}
+
+/* Responsive */
+
+@media (max-width: 800px) {
+  .app-main {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(260px, 2fr) minmax(0, 1fr);
+  }
+
+  .summary-panel {
+    border-left: none;
+    border-top: 1px solid #ddd;
+  }
+
+  .map-legend {
+    max-width: 200px;
+    font-size: 0.75rem;
+  }
+}

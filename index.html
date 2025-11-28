@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>DSO Non-e.on Customer Postcode Mapped </title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Starbeck / Harrogate Customer Density Map</title>
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+
+</head>
+<body>
+  <div id="app">
+    <header class="app-header">
+      <h1>Customer Density – Harrogate / Knaresborough (Non-E.ON)</h1>
+      <p class="subtitle">
+        One marker per outward postcode (HG1, HG2, HG3, HG5), sized and colour-graded by door count.
+      </p>
+    </header>
+
+    <main class="app-main">
+      <section class="map-panel">
+        <div id="map"></div>
+        <div class="map-legend" id="map-legend">
+          <h2>Legend</h2>
+          <ul>
+            <li><span class="legend-swatch swatch-low"></span> 1–100 doors</li>
+            <li><span class="legend-swatch swatch-mid"></span> 101–300 doors</li>
+            <li><span class="legend-swatch swatch-high"></span> 301+ doors</li>
+          </ul>
+          <p class="legend-note">
+            Marker size also scales with number of doors in that outward postcode.
+          </p>
+        </div>
+      </section>
+
+      <aside class="summary-panel">
+        <h2>Summary</h2>
+        <ul id="summary-list"></ul>
+      </aside>
+    </main>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
